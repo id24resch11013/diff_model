@@ -1,0 +1,2 @@
+O=C([O-])c1ccc(Oc2cc(Oc3ccc(C(=O)[O-])cc3)cc(C(=O)[O-])c2)cc1 O=C([O-])c1cc([*:1])cc([*:2])c1 O=C([O-])c1ccc(O[*:1])cc1.O=C([O-])c1ccc(O[*:2])cc1 4.862188539125154 2.0926872957456237
+C(=Cc1ccc(C(c2ccc(C=Cc3ccncc3)cc2)(c2ccc(C=Cc3ccncc3)cc2)c2ccc(C=Cc3ccncc3)cc2)cc1)c1ccncc1 c1cc([*:2])ccc1[*:1] C(=C[*:2])c1ccncc1.C(=Cc1ccc(C(c2ccc(C=Cc3ccncc3)cc2)(c2ccc(C=Cc3ccncc3)cc2)[*:1])cc1)c1ccncc1 5.868405944547463 3.090626027397793

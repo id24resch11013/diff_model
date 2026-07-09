@@ -1,0 +1,3 @@
+filename,All_Metals,ASA_m2_g,AV_cm3_g,Has_OMS,cif_path,MOFid,metal_node,organic_linker,node_clean
+FUFREE_freeONLY,Fe,0.0,0.245935,No,/content/FSR_public_7061/structure_6825/FUFREE_freeONLY.cif,[O-]C(=O)c1[nH]c(nc1C(=O)[O-])c1ccncc1.[OH2][Fe] MOFid-v1.UNKNOWN.cat0.NO_REF;FUFREE_freeONLY,[OH2][Fe],['[O-]C(=O)c1[nH]c(nc1C(=O)[O-])c1ccncc1'],OH2Fe
+MUTDEM_freeONLY,Fe,1495.81,0.574487,No,/content/FSR_public_7061/structure_6825/MUTDEM_freeONLY.cif,[OH2][Fe].c1ccc(nc1)[C]1N[N]C(=N1)C1=NN=C[N]1.c1ccc(nc1)[C]1N[N]C(=N1)C1=[N]=CN=N1 MOFid-v1.lvt.cat0.NO_REF;MUTDEM_freeONLY,[OH2][Fe],"['c1ccc(nc1)[C]1N[N]C(=N1)C1=NN=C[N]1', 'c1ccc(nc1)[C]1N[N]C(=N1)C1=[N]=CN=N1']",OH2Fe

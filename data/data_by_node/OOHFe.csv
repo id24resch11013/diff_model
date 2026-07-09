@@ -1,0 +1,4 @@
+filename,All_Metals,ASA_m2_g,AV_cm3_g,Has_OMS,cif_path,MOFid,metal_node,organic_linker,node_clean
+CAXWAB_freeONLY,Fe,1043.68,0.389731,No,/content/FSR_public_7061/structure_6825/CAXWAB_freeONLY.cif,[O-]C(=O)c1cc([O])c(cc1[O])C(=O)[O-].[O][OH][Fe] MOFid-v1.UNKNOWN.cat0.NO_REF;CAXWAB_freeONLY,[O][OH][Fe],['[O-]C(=O)c1cc([O])c(cc1[O])C(=O)[O-]'],OOHFe
+CAXWEF_freeONLY,Fe,1088.92,0.391496,No,/content/FSR_public_7061/structure_6825/CAXWEF_freeONLY.cif,[O-]C(=O)[C]1[CH]C(=O)[C]([CH]C1=O)C(=O)[O-].[O][OH][Fe] MOFid-v1.UNKNOWN.cat0.NO_REF;CAXWEF_freeONLY,[O][OH][Fe],['[O-]C(=O)[C]1[CH]C(=O)[C]([CH]C1=O)C(=O)[O-]'],OOHFe
+CAXWIJ_freeONLY,Fe,1123.67,0.395757,No,/content/FSR_public_7061/structure_6825/CAXWIJ_freeONLY.cif,[O-]C(=O)C1=CC(=O)C(=CC1=O)C(=O)[O-].[O][OH][Fe] MOFid-v1.UNKNOWN.cat0.NO_REF;CAXWIJ_freeONLY,[O][OH][Fe],['[O-]C(=O)C1=CC(=O)C(=CC1=O)C(=O)[O-]'],OOHFe

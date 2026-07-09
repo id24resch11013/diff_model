@@ -1,0 +1,17 @@
+uuid,molecule,fragments,linker,anchor_1,anchor_2,energy
+0,Fc1cc(-c2ccc(-c3c(F)cncc3F)c(F)c2F)c(F)cn1,Fc1ccc(F)nc1.Fc1cncc(F)c1,Fc1ccccc1F,3,15,49.67663599049656
+1,Fc1cc(-c2ccc(-c3c(F)cncc3F)c(F)c2F)c(F)cn1,Fc1ccc(F)nc1.Fc1cncc(F)c1,Fc1ccccc1F,3,15,49.67663599406253
+2,Fc1cc(-c2ccc(-c3c(F)cncc3F)c(F)c2F)c(F)cn1,Fc1ccc(F)nc1.Fc1cncc(F)c1,Fc1ccccc1F,3,15,49.6766359949987
+3,Fc1cc(-c2ccc(-c3c(F)cncc3F)c(F)c2F)c(F)cn1,Fc1ccc(F)nc1.Fc1cncc(F)c1,Fc1ccccc1F,3,15,49.67663600703391
+4,Fc1cc(-c2ccc(-c3c(F)cncc3F)c(F)c2F)c(F)cn1,Fc1ccc(F)nc1.Fc1cncc(F)c1,Fc1ccccc1F,3,15,49.776758699669564
+5,Fc1cc(-c2ccc(-c3c(F)cncc3F)c(F)c2F)c(F)cn1,Fc1ccc(F)nc1.Fc1cncc(F)c1,Fc1ccccc1F,3,15,49.77675870770855
+6,Fc1cc(-c2ccc(-c3c(F)cncc3F)c(F)c2F)c(F)cn1,Fc1ccc(F)nc1.Fc1cncc(F)c1,Fc1ccccc1F,3,15,49.77675870868262
+7,Fc1cc(-c2ccc(-c3c(F)cncc3F)c(F)c2F)c(F)cn1,Fc1ccc(F)nc1.Fc1cncc(F)c1,Fc1ccccc1F,3,15,49.77675875159429
+8,Fc1cc(-c2ccc(-c3cc(F)nc(F)c3F)c(F)c2F)c(F)cn1,Fc1ccc(F)c(F)n1.Fc1ccc(F)nc1,Fc1ccccc1F,3,12,49.06808636592619
+9,Fc1cc(-c2ccc(-c3cc(F)nc(F)c3F)c(F)c2F)c(F)cn1,Fc1ccc(F)c(F)n1.Fc1ccc(F)nc1,Fc1ccccc1F,3,12,49.068086398222995
+10,Fc1cc(-c2ccc(-c3cc(F)nc(F)c3F)c(F)c2F)c(F)cn1,Fc1ccc(F)c(F)n1.Fc1ccc(F)nc1,Fc1ccccc1F,3,12,49.1709690365175
+11,Fc1cc(-c2ccc(-c3cc(F)nc(F)c3F)c(F)c2F)c(F)cn1,Fc1ccc(F)c(F)n1.Fc1ccc(F)nc1,Fc1ccccc1F,3,12,49.170969060443454
+12,Fc1cc(-c2ccc(-c3cc(F)nc(F)c3F)c(F)c2F)c(F)cn1,Fc1ccc(F)c(F)n1.Fc1ccc(F)nc1,Fc1ccccc1F,3,12,49.171958053732894
+13,Fc1cc(-c2ccc(-c3cc(F)nc(F)c3F)c(F)c2F)c(F)cn1,Fc1ccc(F)c(F)n1.Fc1ccc(F)nc1,Fc1ccccc1F,3,12,49.171958056011825
+14,Fc1cc(-c2ccc(-c3cc(F)nc(F)c3F)c(F)c2F)c(F)cn1,Fc1ccc(F)c(F)n1.Fc1ccc(F)nc1,Fc1ccccc1F,3,12,49.26623796376552
+15,Fc1cc(-c2ccc(-c3cc(F)nc(F)c3F)c(F)c2F)c(F)cn1,Fc1ccc(F)c(F)n1.Fc1ccc(F)nc1,Fc1ccccc1F,3,12,49.26623796531388

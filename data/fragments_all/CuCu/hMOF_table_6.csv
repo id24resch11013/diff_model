@@ -1,0 +1,16 @@
+uuid,molecule,fragments,linker,anchor_1,anchor_2,energy
+0,Cc1cc(-c2nnc(-c3c(C)cncc3C)nn2)cc(C)n1,Cc1cccc(C)n1.Cc1cncc(C)c1,c1nncnn1,3,15,50.819068122568524
+1,Cc1cc(-c2nnc(-c3c(C)cncc3C)nn2)cc(C)n1,Cc1cccc(C)n1.Cc1cncc(C)c1,c1nncnn1,3,15,50.819068123323504
+2,Cc1cc(-c2nnc(-c3c(C)cncc3C)nn2)cc(C)n1,Cc1cccc(C)n1.Cc1cncc(C)c1,c1nncnn1,3,15,50.81906812464468
+3,Cc1cc(-c2nnc(-c3c(C)cncc3C)nn2)cc(C)n1,Cc1cccc(C)n1.Cc1cncc(C)c1,c1nncnn1,3,15,50.81906812485944
+4,Cc1cc(-c2nnc(-c3c(C)cncc3C)nn2)cc(C)n1,Cc1cccc(C)n1.Cc1cncc(C)c1,c1nncnn1,3,15,50.81906812766436
+5,Cc1cc(-c2nnc(-c3c(C)cncc3C)nn2)cc(C)n1,Cc1cccc(C)n1.Cc1cncc(C)c1,c1nncnn1,3,15,50.81906824290881
+6,Cc1cc(-c2nnc(-c3c(C)cncc3C)nn2)cc(C)n1,Cc1cccc(C)n1.Cc1cncc(C)c1,c1nncnn1,3,15,50.81907040177093
+7,Cc1cc(-c2nnc(-c3c(C)cncc3C)nn2)cc(C)n1,Cc1cccc(C)n1.Cc1cncc(C)c1,c1nncnn1,3,15,50.81907063512417
+8,CCC(C#CC(=O)[O-])=CC#CC(=O)[O-],C#CC(=O)[O-].C#CC(=O)[O-],C=CCC,4,9,3.287213810363133
+9,CCC(C#CC(=O)[O-])=CC#CC(=O)[O-],C#CC(=O)[O-].C#CC(=O)[O-],C=CCC,4,9,3.2898818910420933
+10,CCC(C#CC(=O)[O-])=CC#CC(=O)[O-],C#CC(=O)[O-].C#CC(=O)[O-],C=CCC,4,9,3.2898857301793116
+11,CCC(C#CC(=O)[O-])=CC#CC(=O)[O-],C#CC(=O)[O-].C#CC(=O)[O-],C=CCC,4,9,3.304469607375387
+12,CCC(C#CC(=O)[O-])=CC#CC(=O)[O-],C#CC(=O)[O-].C#CC(=O)[O-],C=CCC,4,9,3.5217727121988003
+13,CCC(C#CC(=O)[O-])=CC#CC(=O)[O-],C#CC(=O)[O-].C#CC(=O)[O-],C=CCC,4,9,3.521824707112212
+14,CCC(C#CC(=O)[O-])=CC#CC(=O)[O-],C#CC(=O)[O-].C#CC(=O)[O-],C=CCC,4,9,3.522216296029144

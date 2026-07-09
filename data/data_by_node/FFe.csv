@@ -1,0 +1,5 @@
+filename,All_Metals,ASA_m2_g,AV_cm3_g,Has_OMS,cif_path,MOFid,metal_node,organic_linker,node_clean
+CAHSOU_freeONLY,Fe,0.0,0.166503,No,/content/FSR_public_7061/structure_6825/CAHSOU_freeONLY.cif,F[Fe].F[Fe]F.[Fe].[O]P(=O)([O])[O] MOFid-v1.UNKNOWN.cat0.NO_REF;CAHSOU_freeONLY,F[Fe],['[O]P(=O)([O])[O]'],FFe
+GOSRIP_freeONLY,Fe,0.0,0.226999,No,/content/FSR_public_7061/structure_6825/GOSRIP_freeONLY.cif,F[Fe].F[Fe]F.[Fe].[O]P(=O)(O)[O].[O]P(=O)([O])O.[O]P(=O)([O])[O] MOFid-v1.UNKNOWN.cat0.NO_REF;GOSRIP_freeONLY,F[Fe],"['[O]P(=O)(O)[O]', '[O]P(=O)([O])O', '[O]P(=O)([O])[O]']",FFe
+LUPHIN_freeONLY,Fe,0.0,0.172017,No,/content/FSR_public_7061/structure_6825/LUPHIN_freeONLY.cif,F[Fe].[O]N([P])[O].[O].[O].[O]P(=O)([O])[O].[O][Fe].[O][Fe]F.[O][Fe][O] MOFid-v1.UNKNOWN.cat0.NO_REF;LUPHIN_freeONLY,F[Fe],"['[O]N([P])[O]', '[O]', '[O]', '[O]P(=O)([O])[O]']",FFe
+PEVQIQ_freeONLY,Fe,0.0,0.179535,Yes,/content/FSR_public_7061/structure_6825/PEVQIQ_freeONLY.cif,F[Fe].[OH2][Fe].[OH2][Fe]F.[O]P(=O)([O])[O] MOFid-v1.UNKNOWN.cat0.NO_REF;PEVQIQ_freeONLY,F[Fe],['[O]P(=O)([O])[O]'],FFe

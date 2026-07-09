@@ -1,0 +1,4 @@
+filename,All_Metals,ASA_m2_g,AV_cm3_g,Has_OMS,cif_path,MOFid,metal_node,organic_linker,node_clean
+IXAMAW_freeONLY,Fe,0.0,0.236266,No,/content/FSR_public_7061/structure_6825/IXAMAW_freeONLY.cif,[Fe][O]([Fe])([Fe])[Fe].[O]P(=O)([O])[O] MOFid-v1.bcu.cat0.NO_REF;IXAMAW_freeONLY,[Fe][O]([Fe])([Fe])[Fe],['[O]P(=O)([O])[O]'],FeOFeFeFe
+IXAMEA_freeONLY,Fe,0.0,0.239026,No,/content/FSR_public_7061/structure_6825/IXAMEA_freeONLY.cif,[Fe][O]([Fe])([Fe])[Fe].[O]P(=O)([O])[O] MOFid-v1.bcu.cat0.NO_REF;IXAMEA_freeONLY,[Fe][O]([Fe])([Fe])[Fe],['[O]P(=O)([O])[O]'],FeOFeFeFe
+IXAMIE_freeONLY,Fe,0.0,0.233447,No,/content/FSR_public_7061/structure_6825/IXAMIE_freeONLY.cif,[Fe][O]([Fe])([Fe])[Fe].[O]P(=O)([O])[O] MOFid-v1.bcu.cat0.NO_REF;IXAMIE_freeONLY,[Fe][O]([Fe])([Fe])[Fe],['[O]P(=O)([O])[O]'],FeOFeFeFe
